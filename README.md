@@ -10,19 +10,25 @@ I'm interested in practical engineering, infrastructure development, constructio
 
 Experience
 
-Osmani & Company (Pvt.) Ltd. — Trainee Engineer, Project Management Department
+Osmani & Company (Pvt.) Ltd.
+
+Trainee Engineer | Project Management Department
 October 2026 – Present | Karachi, Pakistan
 
 - Quantity take-offs, BOQ preparation and cost estimation.
 - Measurement verification, cost control and progress documentation.
 
-MN Developers — Site Engineer, RCC Water Tank Project
+MN Developers
+
+Site Engineer | RCC Water Tank Project
 June 2026 – October 2026 | Bahawalpur, Pakistan
 
 - Supervised finishing works on a 50,000-gallon RCC water tank.
 - Coordinated site activities and monitored workmanship.
 
-Frontier Works Organization (FWO) — Field Engineering Assignments
+Frontier Works Organization (FWO)
+
+Field Engineering Assignments
 2024–2025 | Pakistan
 
 - Worked on the 105 km Thar Coal Railway Project and 80 km Cholistan Canal Bank Road.
@@ -59,6 +65,7 @@ Certifications
 - AI Prompt Engineering — Dubai Future Foundation
 - Machine Learning and Advanced AI Techniques — Alison
 - PlanSwift Software Webinar — Concoction Education Services
+- English Language Proficiency Certificate — IUB
 
 Contact
 
